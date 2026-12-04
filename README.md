@@ -26,12 +26,9 @@
 </div>
 <br/>
 
-<div align="center">
-<img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=melanolachef&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
-
-
-<div align="center">
- 
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=melanolachef&layout=compact&hide_border=true&theme=default)
-</div>
+<p align="center">
+      <img
+      src="https://raw.githubusercontent.com/melanolachef/github-stats/main/dist/stats.svg" alt="GitHub Stats" />
+      <img
+      src="https://raw.githubusercontent.com/melanolachef/github-stats/main/dist/langs.svg" alt="Most Used Languages" />
+    </p>
