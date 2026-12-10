@@ -32,3 +32,9 @@
       <img
       src="https://raw.githubusercontent.com/melanolachef/github-stats/main/dist/langs.svg" alt="Most Used Languages" />
     </p>
+
+  <p align="center">
+      <a href="https://open.spotify.com/">
+        <img src="https://spotify-github-readme-seven.vercel.app/api/spotify?theme=shinji" alt="Spotify Now Playing" />
+      </a>
+    </p>
